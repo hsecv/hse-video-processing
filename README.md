@@ -9,6 +9,7 @@
 ## Экзамен
 
 - **Вопросы для студентов:** [`exam/EXAM_QUESTIONS.md`](./exam/EXAM_QUESTIONS.md) — 20 вопросов по лекциям 1–6 и 8–12 (лекции 7 в экзамене нет). Тянете 2 вопроса, объясняете своими словами.
+- **Таблица сдачи ДЗ и оценки за экзамен:** [Google Sheets](https://docs.google.com/spreadsheets/d/1tKbw2VmxFBga5Fmfnio68NsAqhz0n5OJ92sdgd-MQGo/edit?usp=sharing)
 
 ## План лекций
 
